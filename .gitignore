@@ -70,3 +70,7 @@ node_modules/
 # Local databases
 *.db
 
+venv/
+.venv/
+*.db-wal
+*.db-shm
