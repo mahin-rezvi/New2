@@ -7,4 +7,5 @@ setup are maintained in the original app repositories.
   [Startech repository](https://github.com/mahin-rezvi/startech) and its
   [Vercel deployment](https://startech-liard.vercel.app).
 - `new/` is an earlier Dealhaven storefront and API. See the
-  [Dealhaven repository](https://github.com/mahin-rezvi/shop) for current setup.
+  [Dealhaven repository](https://github.com/mahin-rezvi/shop) and its
+  [Vercel deployment](https://dealhaven-pro.vercel.app).
